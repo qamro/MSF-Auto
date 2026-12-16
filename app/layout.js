@@ -14,6 +14,7 @@ const title = `${site.name} – Convoyage automobile, assistance et services aut
 
 export const metadata = {
   metadataBase: new URL(site.url),
+  icons: { icon: "/logo.svg" },
   title: { default: title, template: `%s | ${site.name}` },
   description: site.description,
   openGraph: {
