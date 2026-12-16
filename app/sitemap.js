@@ -8,3 +8,4 @@ export default function sitemap() {
     priority: p === "" ? 1 : 0.7,
   }));
 }
+
