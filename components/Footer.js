@@ -28,7 +28,7 @@ export default function Footer() {
           </ul>
         </div>
       </div>
-      <p className="border-t border-white/15 py-5 text-center text-sm">© {new Date().getFullYear()} {site.name}. Tous droits réservés.</p>
+      <p className="border-t border-white/15 py-5 text-center text-sm">© {new Date().getFullYear()} {site.name}. Tous droits réservés.<span className="mt-1 block">Développé par Mohamed Qamar Eddine Bakhouche</span></p>
     </footer>
   );
 }
