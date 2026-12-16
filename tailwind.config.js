@@ -10,8 +10,8 @@ module.exports = {
         accent: { DEFAULT: "#ffc20e", dark: "#e6ad00" },
       },
       fontFamily: {
-        sans: ["var(--font-body)", "system-ui", "sans-serif"],
-        display: ["var(--font-display)", "system-ui", "sans-serif"],
+        sans: ["Barlow", "system-ui", "sans-serif"],
+        display: ["Barlow Condensed", "system-ui", "sans-serif"],
       },
     },
   },
