@@ -3,6 +3,7 @@ import { useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { collection, addDoc, serverTimestamp } from "firebase/firestore";
 import { getDb } from "@/lib/firebase";
+import { notify } from "@/lib/notify";
 import { services, site } from "@/lib/site";
 import Field from "./Field";
 
@@ -33,6 +34,7 @@ export default function QuoteForm() {
         status: "new",
         createdAt: serverTimestamp(),
       });
+      notify({ type: "quote", ...Object.fromEntries(d.entries()) });
       formEl.reset();
       setStatus("done");
     } catch (err) {
@@ -85,4 +87,3 @@ export default function QuoteForm() {
     </form>
   );
 }
-
