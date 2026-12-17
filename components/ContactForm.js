@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { collection, addDoc, serverTimestamp } from "firebase/firestore";
 import { getDb } from "@/lib/firebase";
+import { notify } from "@/lib/notify";
 import Field from "./Field";
 
 export default function ContactForm() {
@@ -21,6 +22,7 @@ export default function ContactForm() {
         message: v("message"),
         createdAt: serverTimestamp(),
       });
+      notify({ type: "contact", ...Object.fromEntries(d.entries()) });
       formEl.reset();
       setStatus("done");
     } catch (err) {
@@ -51,4 +53,3 @@ export default function ContactForm() {
     </form>
   );
 }
-
