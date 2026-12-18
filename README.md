@@ -41,7 +41,7 @@ MSF Auto, c’est **un seul interlocuteur pour tous les besoins automobiles**. L
 
 ### Dans votre espace de gestion
 
-Adresse : **https://[VOTRE-DOMAINE]/admin** (à mettre dans vos favoris)
+Adresse : **https://msf-auto.vercel.app/admin** (à mettre dans vos favoris)
 
 1. Connectez-vous avec votre e-mail et votre mot de passe.
 2. Choisissez **Demandes de devis** ou **Messages**. Les plus récentes sont en haut ; celles à traiter ont un trait jaune.
