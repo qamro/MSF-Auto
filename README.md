@@ -27,7 +27,7 @@ MSF Auto, c’est **un seul interlocuteur pour tous les besoins automobiles**. L
 - **Une demande de devis en quelques champs**, avec un bouton « Demander un devis » sous chaque service qui préremplit la prestation choisie.
 - **Un bouton WhatsApp sur toutes les pages**, pour qu’un client vous écrive en un clic.
 - **Un affichage adapté** aux téléphones, aux tablettes et aux ordinateurs.
-- **Les bases du référencement Google** : titres, descriptions et plan du site, pour que votre site soit trouvable.
+- **Les bases du référencement Google (SEO)** : titres, descriptions et plan du site, pour que votre site soit trouvable.
 
 ## Comment vous recevez les demandes
 
